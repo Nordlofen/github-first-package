@@ -30,6 +30,7 @@ Expected output:
 
 ```text
 Hej pa dig!
+Hoppas du far en fin dag!
 ```
 
 ## Install from GitHub
