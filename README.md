@@ -11,6 +11,7 @@ One single Python module:
 That module exposes one function:
 
 - `test()`
+- `hello(name=None)`
 
 ## Local usage
 
@@ -26,10 +27,24 @@ from test import test
 test()
 ```
 
+You can also call:
+
+```python
+from test import hello
+hello("Anders")
+```
+
 Expected output:
 
 ```text
 Hej pa dig!
+Hoppas du far en fin dag!
+```
+
+For `hello("Anders")`, expected output is:
+
+```text
+Hej, Anders!
 Hoppas du far en fin dag!
 ```
 
