@@ -1,4 +1,6 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+*.egg-info/
+TestaRepos.ipynb
 .DS_Store
